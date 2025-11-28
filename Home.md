@@ -36,4 +36,11 @@ In this study, we aim to identify and analyze genetic variants that contribute t
 
 3. Often, an early symptom of underlying coronary artery disease
 
+In this study, we will investigate the genetic traits associated with the aforementioned conditions by utilizing the GWAS Catalog. This resource will enable us to systematically explore published genome-wide association studies, identify relevant SNP-trait associations, and integrate these findings into our analysis framework.
+
+The GWAS Catalog is a publicly available, curated database of all published genome-wide association studies (GWAS) and their results. It is jointly developed by the NHGRI (National Human Genome Research Institute) and EMBL-EBI (European Bioinformatics Institute)
+
+
+
+
 
